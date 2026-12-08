@@ -39,3 +39,9 @@ In Development
 
 Author
 Wayne Jamison Cybersecurity Student
+
+Status: Ready for review
+
+Demo: https://youtu.be/sEjBCY3Y3zQ
+
+Walkthrough: https://www.youtube.com/watch?v=Tv5sWWUmJ9Y
